@@ -1,5 +1,5 @@
 {
-  "version": "1.0.5",
+  "version": "1.0.6",
   "apk": "xiaohe.apk",
-  "notes": "知识点模糊搜索；修复自动更新的下载安装"
+  "notes": "设置页AI配置折叠隐藏（API"
 }
