@@ -1,5 +1,5 @@
 {
-  "version": "1.0.9",
+  "version": "1.1.0",
   "apk": "xiaohe.apk",
-  "notes": "修复自动更新：改用nativePromise底层桥接（第4次修复）"
+  "notes": "AI服务商配置方案（Key+地址+模型整套切换/DeepSeek支持）+模型列表自动检测"
 }
