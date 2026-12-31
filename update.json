@@ -1,5 +1,5 @@
 {
-  "version": "1.2.6",
+  "version": "1.2.7",
   "apk": "xiaohe.apk",
-  "notes": "语音播报降速至0.75，适合孩子跟读"
+  "notes": "兜底TTS同步降速0.75"
 }
