@@ -1,5 +1,5 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "apk": "xiaohe.apk",
-  "notes": "顶栏加小青蛙图标（自动更新链路测试）"
+  "notes": "修复：版本检查改用GitHub"
 }
