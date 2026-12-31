@@ -1,5 +1,5 @@
 {
-  "version": "1.0.8",
+  "version": "1.0.9",
   "apk": "xiaohe.apk",
-  "notes": "API"
+  "notes": "修复自动更新：改用nativePromise底层桥接（第4次修复）"
 }
