@@ -1,5 +1,5 @@
 {
-  "version": "1.1.2",
+  "version": "1.1.3",
   "apk": "xiaohe.apk",
-  "notes": "模型供应商管理改版：列表卡片式+编辑弹页+点卡片即切换"
+  "notes": "更新下载多通道容灾（jsDelivr多节点+GitHub"
 }
