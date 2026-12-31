@@ -1,5 +1,5 @@
 {
-  "version": "1.0.6",
+  "version": "1.0.7",
   "apk": "xiaohe.apk",
-  "notes": "设置页AI配置折叠隐藏（API"
+  "notes": "修复自动更新插件加载时序（第三次验证）"
 }
