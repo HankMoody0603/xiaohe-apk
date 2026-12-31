@@ -1,5 +1,5 @@
 {
-  "version": "1.0.7",
+  "version": "1.0.8",
   "apk": "xiaohe.apk",
-  "notes": "修复自动更新插件加载时序（第三次验证）"
+  "notes": "API"
 }
