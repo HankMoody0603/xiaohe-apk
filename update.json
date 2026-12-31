@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
+  "version": "1.1.1",
   "apk": "xiaohe.apk",
-  "notes": "AI服务商配置方案（Key+地址+模型整套切换/DeepSeek支持）+模型列表自动检测"
+  "notes": "修复：原生插件改在super.onCreate之前注册（自动更新最终修复）"
 }
