@@ -1,5 +1,5 @@
 {
-  "version": "1.4.4",
+  "version": "1.4.5",
   "apk": "xiaohe.apk",
-  "notes": "版本检查改走原生HTTP通道：无跨域限制，Gitee国内源无VPN可用"
+  "notes": "PDF打开方式改为系统应用选择器，不再默认跳转钉钉"
 }
