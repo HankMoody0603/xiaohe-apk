@@ -1,5 +1,5 @@
 {
-  "version": "1.3.5",
+  "version": "1.4.3",
   "apk": "xiaohe.apk",
-  "notes": "语音输入提速：权限检查一次通过后续免检；松开等待缩至250ms"
+  "notes": "更新通道改Gitee国内优先：检查与下载直连Gitee，无需VPN秒更"
 }
