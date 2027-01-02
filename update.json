@@ -1,5 +1,5 @@
 {
-  "version": "1.4.3",
+  "version": "1.4.4",
   "apk": "xiaohe.apk",
-  "notes": "更新通道改Gitee国内优先：检查与下载直连Gitee，无需VPN秒更"
+  "notes": "版本检查改走原生HTTP通道：无跨域限制，Gitee国内源无VPN可用"
 }
