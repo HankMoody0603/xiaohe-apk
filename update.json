@@ -1,5 +1,5 @@
 {
-  "version": "1.4.5",
+  "version": "1.4.6",
   "apk": "xiaohe.apk",
-  "notes": "PDF打开方式改为系统应用选择器，不再默认跳转钉钉"
+  "notes": "PDF打开改为APP内应用自选列表（不再被钉钉劫持）"
 }
